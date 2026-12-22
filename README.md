@@ -1,8 +1,21 @@
 # 💫 About Me:
-🚀 Frontend Developer with 5+ years of experience in React.js, Next.js & TypeScript
-💼 Specialized in building scalable FinTech dashboards & enterprise platforms
-🔧 Experienced with micro-frontend architecture, OAuth2/OIDC, and CI/CD pipelines
+🚀 Frontend-focused Developer with 5+ years of experience in React.js, Next.js & TypeScript  
+💼 Specialized in building scalable FinTech dashboards & enterprise platforms  
+🛠️ Backend experience with Node.js, NestJS & Express, plus working knowledge of Python (FastAPI)  
+☁️ Cloud & DevOps exposure: AWS (S3, Lambda), Azure, Docker & CI/CD  
+🔧 Experienced with micro-frontend architecture and OAuth2/OIDC  
+🤖 Exploring AI integration with the Anthropic SDK  
 📌 Open to new opportunities — let's connect!
+
+## 🧰 Tech Stack
+**Languages:** JavaScript, TypeScript, Python  
+**Frontend:** React.js, Next.js, Redux Toolkit, Zustand, TanStack Query, Micro-Frontends (Module Federation)  
+**Backend:** Node.js, NestJS, Express, tRPC, REST APIs, GraphQL, FastAPI  
+**Database:** MongoDB, SQL, Supabase  
+**Cloud:** AWS (S3, Lambda), Azure, GCP  
+**DevOps:** Docker, GitHub Actions, CI/CD, SonarQube  
+**Auth:** OAuth2, OIDC, JWT, Keycloak  
+**Testing:** Jest, React Testing Library, Playwright, Cypress, Selenium
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/syedsohel786) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sdsohel0044@gmail.com) 
