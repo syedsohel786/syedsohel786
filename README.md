@@ -7,16 +7,6 @@
 🤖 Exploring AI integration with the Anthropic SDK  
 📌 Open to new opportunities — let's connect!
 
-## 🧰 Tech Stack
-**Languages:** JavaScript, TypeScript, Python  
-**Frontend:** React.js, Next.js, Redux Toolkit, Zustand, TanStack Query, Micro-Frontends (Module Federation)  
-**Backend:** Node.js, NestJS, Express, tRPC, REST APIs, GraphQL, FastAPI  
-**Database:** MongoDB, SQL, Supabase  
-**Cloud:** AWS (S3, Lambda), Azure, GCP  
-**DevOps:** Docker, GitHub Actions, CI/CD, SonarQube  
-**Auth:** OAuth2, OIDC, JWT, Keycloak  
-**Testing:** Jest, React Testing Library, Playwright, Cypress, Selenium
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/syedsohel786) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sdsohel0044@gmail.com) 
 
@@ -29,5 +19,19 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=syedsohel786&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### ⚙️ Backend & Cloud
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+![GraphQL](https://img.shields.io/badge/graphql-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Supabase](https://img.shields.io/badge/supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Keycloak](https://img.shields.io/badge/keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/google%20cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
